@@ -4,8 +4,8 @@
 In this project I am using real data set to practice basic data analysis
 ## 🎯 Objective
 - Dataset understanding
-- Basic cleaning 
-- to find Simple insights 
+- Basic data cleaning 
+- Finding Simple insights 
 
 ## 🛠 Tools Used
 - Python
@@ -18,9 +18,9 @@ In this project I am using real data set to practice basic data analysis
 - Basic statistics completed
 
 ## ✅ Key Learnings
-- pandas দিয়ে data loadong
+-  data loadong with pandas
 - .head(), .info(), .describe() using
-- README লিখে কাজ explaining
+- explaining work with README
 
 ## 📂 Files
 - `analysis.ipynb` → main notebook
