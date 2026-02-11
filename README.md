@@ -1,4 +1,30 @@
 ## Hi there 👋
+# Data Analysis practice day 1
+## Project overview 
+In this project I am using real data set to practice basic data analysis
+## 🎯 Objective
+- Dataset understanding
+- Basic cleaning 
+- to find Simple insights 
+
+## 🛠 Tools Used
+- Python
+- Pandas
+- Jupyter Notebook
+
+## 📊 What I Did
+- Dataset load done
+- Missing values checked
+- Basic statistics completed
+
+## ✅ Key Learnings
+- pandas দিয়ে data loadong
+- .head(), .info(), .describe() using
+- README লিখে কাজ explaining
+
+## 📂 Files
+- `analysis.ipynb` → main notebook
+- `README.md` → project description
 
 <!--
 **Sabiqun69/Sabiqun69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
